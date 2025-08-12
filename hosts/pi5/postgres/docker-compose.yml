@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: bachtran02
+      POSTGRES_PASSWORD: 1234
+      POSTGRES_DB: default_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./pgdata:/var/lib/postgresql/data
+    networks:
+      - docker_global_network
+
+networks:
+  docker_global_network:
+    external: true

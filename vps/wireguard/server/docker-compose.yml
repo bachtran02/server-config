@@ -1,5 +1,3 @@
-version: "3.8"
-
 services:
   wireguard:
     image: lscr.io/linuxserver/wireguard:latest
@@ -28,6 +26,7 @@ services:
         - 51820:51820/udp # wireguard
         - 80:80           # http
         - 443:443         # https
+        - 7443:7443       # bot websocket server
   haproxy:
       image: haproxy
       container_name: haproxy_server
