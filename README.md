@@ -1,8 +1,16 @@
 # Homelab Configuration
 
-This repository contains the configuration files for my personal homelab setup. I use Docker to containerize my services and HAProxy, Traefik as reverse proxies.
+This repository contains the configuration files for my personal homelab setup.
 
-## Hosts
+## Inspiration
+The idea of self-hosting my own [website](https://bachtran.dev) kickstarted this whole project, which has been both fun to build and rewarding to maintain. Getting my hands dirty with Linux terminals on different devices has made me much more familiar with the stack and helped me appreciate the lightweight, developer-friendly nature of Linux. The setup is inspired by this [WireGuard HAProxy Gateway guide](https://theorangeone.net/posts/wireguard-haproxy-gateway/) and [topi314](https://github.com/topi314).
+
+
+![WireGuard + HAProxy Architecture](https://mermaid.ink/svg/pako:eJxdkD0PgjAQhv9K09kO6uZggoAwOBjxYygOlR7ayIc5wGgM_116CjEOTd7n7b13l3vxpNTAZ4yfUd0ubLWJMS7sc6RfaLarAKuj5ao5fUr268jyQobOGsvHk35deTAIQaNQswjwDkg2FLrvN-TDModvjfW9n6SbGShqSvpyiwpScyVaShswCbAxcTDwhDgcePo_1xFivqCFO-HSrkIIj0Z3jk_DOrHsRdCLkI8YzwFzZXR3oRevL5DTrTSkqslq3rZvyWRwdA==)
+*Diagram from [WireGuard HAProxy Gateway](https://theorangeone.net/posts/wireguard-haproxy-gateway/).*
+
+
+## Servers
 
 ### Virtual Private Server (`vps`)
 
